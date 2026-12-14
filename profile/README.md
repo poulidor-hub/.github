@@ -10,13 +10,25 @@ exploitation simple sur un serveur unique.
 
 | Dépôt | Rôle | Version |
 |---|---|---|
-| [`HUB`](https://github.com/poulidor-hub/HUB) | Le Hub : SSO, PKI, registre des apps, messagerie, sauvegardes, WireGuard | ![v](https://img.shields.io/badge/version-3.123.3-blue) |
-| [`HUBsocle`](https://github.com/poulidor-hub/HUBsocle) | Socle versionné des applications (API fine branchée sur le Hub) | ![v](https://img.shields.io/badge/version-2.46.0-blue) |
+| [`HUB`](https://github.com/poulidor-hub/HUB) | Le Hub : SSO, PKI, registre des apps, messagerie, sauvegardes, WireGuard | ![v](https://img.shields.io/badge/version-3.135.1-blue) |
+| [`HUBsocle`](https://github.com/poulidor-hub/HUBsocle) | Socle versionné des applications (API fine branchée sur le Hub) | ![v](https://img.shields.io/badge/version-2.48.1-blue) |
 | [`HUBapp-template`](https://github.com/poulidor-hub/HUBapp-template) | Gabarit d'application branchée sur le Hub (FastAPI + React) | ![v](https://img.shields.io/badge/version-2.41.0-blue) |
 | [`HUBCSS`](https://github.com/poulidor-hub/HUBCSS) | Design system CSS/JS servi aux applications | ![v](https://img.shields.io/badge/version-0.3.8-blue) |
-| [`hubctl`](https://github.com/poulidor-hub/hubctl) | CLI d'administration du parc (init, update, ateliers, coffre) | ![v](https://img.shields.io/badge/version-0.28.2-blue) |
-| [`hub-mcp`](https://github.com/poulidor-hub/hub-mcp) | Serveur MCP pour piloter le Hub depuis un assistant IA (~65 outils) | ![v](https://img.shields.io/badge/version-0.16.4-blue) |
-| [`POULIDOR`](https://github.com/poulidor-hub/POULIDOR) | Méta-dépôt : documentation, guide interactif, scripts transverses | ![v](https://img.shields.io/badge/version-0.93.2-blue) |
+| [`hubctl`](https://github.com/poulidor-hub/hubctl) | CLI d'administration du parc (init, update, rollback, ateliers, coffre) | ![v](https://img.shields.io/badge/version-0.34.1-blue) |
+| [`hub-mcp`](https://github.com/poulidor-hub/hub-mcp) | Serveur MCP pour piloter le Hub depuis un assistant IA (66 outils) | ![v](https://img.shields.io/badge/version-0.16.5-blue) |
+| [`POULIDOR`](https://github.com/poulidor-hub/POULIDOR) | Méta-dépôt : documentation, guide interactif, scripts transverses | ![v](https://img.shields.io/badge/version-0.103.13-blue) |
+
+## La stack en images
+
+| | |
+|---|---|
+| ![Cockpit d'administration](https://raw.githubusercontent.com/poulidor-hub/POULIDOR/main/docs/screenshots/hub-admin-cockpit.png) | ![Mises à jour du parc](https://raw.githubusercontent.com/poulidor-hub/POULIDOR/main/docs/screenshots/hub-admin-maj.png) |
+| *Cockpit d'administration : parc, VPN, OIDC, sauvegardes* | *Mises à jour : Hub, socle et 38 apps du parc, un clic* |
+| ![Sessions actives](https://raw.githubusercontent.com/poulidor-hub/POULIDOR/main/docs/screenshots/hub-sessions.png) | ![Design system](https://raw.githubusercontent.com/poulidor-hub/POULIDOR/main/docs/screenshots/hubcss-design-system.png) |
+| *Sessions actives : vue sécurité, déconnexion forcée* | *Design system HUBCSS : thèmes clair/sombre servis aux apps* |
+
+> Vues d'un parc en production (données anonymisées) — mêmes captures et
+> légendes que le [README du méta-dépôt](https://github.com/poulidor-hub/POULIDOR#aperçu).
 
 ## Démarrage rapide — un serveur opérationnel en ~7 min
 
