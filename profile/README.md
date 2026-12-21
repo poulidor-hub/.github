@@ -10,7 +10,7 @@ exploitation simple sur un serveur unique.
 
 | Dépôt | Rôle | Version |
 |---|---|---|
-| [`HUB`](https://github.com/poulidor-hub/HUB) | Le Hub : SSO, PKI, registre des apps, messagerie, sauvegardes, WireGuard | ![v](https://img.shields.io/badge/version-3.146.1-blue) |
+| [`HUB`](https://github.com/poulidor-hub/HUB) | Le Hub : SSO, PKI, registre des apps, messagerie, sauvegardes, WireGuard | ![v](https://img.shields.io/badge/version-3.146.2-blue) |
 | [`HUBsocle`](https://github.com/poulidor-hub/HUBsocle) | Socle versionné des applications (API fine branchée sur le Hub) | ![v](https://img.shields.io/badge/version-2.50.2-blue) |
 | [`HUBapp-template`](https://github.com/poulidor-hub/HUBapp-template) | Gabarit d'application branchée sur le Hub (FastAPI + React) | ![v](https://img.shields.io/badge/version-2.44.3-blue) |
 | [`HUBCSS`](https://github.com/poulidor-hub/HUBCSS) | Design system CSS/JS servi aux applications | ![v](https://img.shields.io/badge/version-0.3.8-blue) |
