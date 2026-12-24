@@ -16,7 +16,7 @@ exploitation simple sur un serveur unique.
 | [`HUBCSS`](https://github.com/poulidor-hub/HUBCSS) | Design system CSS/JS servi aux applications | ![v](https://img.shields.io/badge/version-0.6.1-blue) |
 | [`hubctl`](https://github.com/poulidor-hub/hubctl) | CLI d'administration du parc (init, update, rollback, ateliers, coffre) | ![v](https://img.shields.io/badge/version-0.39.2-blue) |
 | [`hub-mcp`](https://github.com/poulidor-hub/hub-mcp) | Serveur MCP pour piloter le Hub depuis un assistant IA (66 outils) | ![v](https://img.shields.io/badge/version-0.17.2-blue) |
-| [`POULIDOR`](https://github.com/poulidor-hub/POULIDOR) | Méta-dépôt : documentation, guide interactif, scripts transverses | ![v](https://img.shields.io/badge/version-0.107.71-blue) |
+| [`POULIDOR`](https://github.com/poulidor-hub/POULIDOR) | Méta-dépôt : documentation, guide interactif, scripts transverses | ![v](https://img.shields.io/badge/version-0.107.72-blue) |
 
 ## La stack en images
 
