@@ -11,8 +11,8 @@ exploitation simple sur un serveur unique.
 | Dépôt | Rôle | Version |
 |---|---|---|
 | [`HUB`](https://github.com/poulidor-hub/HUB) | Le Hub : SSO, PKI, registre des apps, messagerie, sauvegardes, WireGuard | ![v](https://img.shields.io/badge/version-3.163.0-blue) |
-| [`HUBsocle`](https://github.com/poulidor-hub/HUBsocle) | Socle versionné des applications (API fine branchée sur le Hub) | ![v](https://img.shields.io/badge/version-2.54.5-blue) |
-| [`HUBapp-template`](https://github.com/poulidor-hub/HUBapp-template) | Gabarit d'application branchée sur le Hub (FastAPI + React) | ![v](https://img.shields.io/badge/version-2.46.1-blue) |
+| [`HUBsocle`](https://github.com/poulidor-hub/HUBsocle) | Socle versionné des applications (API fine branchée sur le Hub) | ![v](https://img.shields.io/badge/version-2.54.6-blue) |
+| [`HUBapp-template`](https://github.com/poulidor-hub/HUBapp-template) | Gabarit d'application branchée sur le Hub (FastAPI + React) | ![v](https://img.shields.io/badge/version-2.46.2-blue) |
 | [`HUBCSS`](https://github.com/poulidor-hub/HUBCSS) | Design system CSS/JS servi aux applications | ![v](https://img.shields.io/badge/version-0.6.1-blue) |
 | [`hubctl`](https://github.com/poulidor-hub/hubctl) | CLI d'administration du parc (init, update, rollback, ateliers, coffre) | ![v](https://img.shields.io/badge/version-0.41.0-blue) |
 | [`hub-mcp`](https://github.com/poulidor-hub/hub-mcp) | Serveur MCP pour piloter le Hub depuis un assistant IA (66 outils) | ![v](https://img.shields.io/badge/version-0.17.2-blue) |
